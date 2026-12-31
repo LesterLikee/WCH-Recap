@@ -816,6 +816,286 @@
   }
   .persona-sub { font-size: 11px; color: var(--muted); margin-top: 4px; max-width: 280px; }
 
+  /* ══════════════════════════════════════════════════
+     DESKTOP WIDESCREEN LANDSCAPE MODE (>= 900px)
+     Keeps mobile vertical 9:16 untouched!
+     ══════════════════════════════════════════════════ */
+  @media (min-width: 900px) {
+    .stage { padding: 0; }
+    .deck {
+      max-width: none;
+      width: 100vw;
+      height: 100dvh;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    .nav-prev { left: 18px; }
+    .nav-next { right: 18px; }
+
+    .top-chrome { padding: 14px 32px 12px; }
+    .chrome-row { font-size: 11.5px; }
+
+    .slide {
+      padding: 68px 86px 68px;
+      align-items: center;
+    }
+    .slide.top-align {
+      padding-top: 70px;
+      align-items: stretch;
+    }
+    .slide > * {
+      width: 100%;
+      max-width: 1220px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .slide > .door-frame,
+    .slide > .intro-orbit {
+      max-width: none;
+    }
+    .slide > .intro-content { max-width: 660px; }
+
+    .slide-presenter {
+      max-width: 820px !important;
+      margin: 0 auto 14px !important;
+      padding: 6px 14px;
+      background: rgba(255,255,255,0.045);
+      border: 1px solid rgba(255,255,255,0.09);
+    }
+
+    h1 { font-size: clamp(58px, 6vw, 82px); }
+    h2 { font-size: clamp(32px, 3vw, 44px); }
+    .big-num { font-size: clamp(72px, 7.5vw, 108px); }
+    .sub { font-size: 15px; }
+
+    /* Spacious 2-column grids on widescreen so everything fills nicely with ZERO scroll */
+    .rank-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 16px;
+    }
+    .ritem { padding: 9px 14px; font-size: 14px; }
+    .ritem.compact { padding: 8px 12px; font-size: 13px; }
+    .row-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 26px;
+    }
+    .lore-tl {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 18px;
+      padding-left: 0;
+    }
+    .lore-tl::before, .tl-item::before { display: none; }
+    .tl-item { padding: 11px 15px; }
+    .tl-top { font-size: 13.5px; }
+    .tl-desc { font-size: 12px; }
+    .nick-feed {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 14px;
+    }
+    .nick-item { padding: 9px 13px; font-size: 12.5px; }
+
+    .stat-grid { gap: 16px; }
+    .stat-box { padding: 18px 14px; }
+    .stat-box .val { font-size: 28px; }
+    .stat-box .lbl { font-size: 11px; }
+    .mchart { height: 220px; }
+    .hchart { height: 74px; }
+    .dchart { height: 270px; }
+    .podium { max-width: 780px !important; margin: 12px auto 18px !important; gap: 18px; }
+    .pod { padding: 16px 12px 14px; }
+    .pod.p1 { padding: 22px 12px 18px; }
+    .pod .pn { font-size: 14.5px; }
+    .pod .ph { font-size: 20px; }
+    .chip-cloud { justify-content: center; gap: 10px; max-width: 1060px; }
+    .mchip { font-size: 13px; padding: 5px 14px 5px 5px; }
+
+    .vs-rows {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px 18px;
+    }
+    .vs-head { max-width: 820px; margin: 10px auto 0; }
+    .vs-row { padding: 10px 14px; }
+    .vs-top { font-size: 13.5px; }
+
+    .morph-stage {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      grid-template-rows: auto auto auto;
+      column-gap: 32px;
+      align-items: center;
+      text-align: left;
+      padding: 24px 36px;
+      max-width: 900px;
+      margin: 10px auto 0;
+    }
+    .morph-arena { grid-row: 1 / 4; margin: 0 auto; transform: scale(1.2); }
+    .morph-meta { text-align: left; margin-top: 0; }
+    .morph-name { font-size: 26px; }
+    .morph-month-strip { max-width: 100%; height: 30px; }
+    .shifter-pills { justify-content: flex-start; gap: 6px; }
+    #shiftNowBtn { justify-self: start; }
+
+    .pfp-wall { grid-template-columns: repeat(9, 1fr); gap: 12px; align-content: center; }
+
+    /* Door & Logo scale gracefully across full desktop viewport */
+    .door-badge { max-width: 440px; padding: 34px 44px; }
+    .door-crest { width: 112px; height: 112px; }
+    .door-title { font-size: 32px; }
+    .logo-hero { width: 148px; height: 148px; }
+    .orbit-ava { padding: 5px 14px 5px 5px; }
+    .orbit-meta b { font-size: 12.5px; max-width: 120px; }
+    .orbit-meta span { font-size: 10px; }
+    .tap-left, .tap-right { width: 8%; }
+    .rank-only-wrap { justify-content: center; margin: auto; }
+    .lookup-wrap { max-width: 460px; }
+    .btn-row { max-width: 560px; margin: 16px auto 0; }
+  }
+
+  /* Funny speech bubble on roaming winners (Slide 1) */
+  .orbit-ava {
+    position: absolute; display: flex; align-items: center; gap: 6px;
+    padding: 3px 10px 3px 3px; border-radius: 99px;
+    background: rgba(16,19,38,0.84); border: 1px solid rgba(255,255,255,0.28);
+    backdrop-filter: blur(10px); color: #fff; text-align: left; font-family: inherit;
+    cursor: pointer; pointer-events: auto; box-shadow: 0 10px 26px rgba(0,0,0,0.48);
+    transition: left 2.8s cubic-bezier(.38,.1,.25,1), top 2.8s cubic-bezier(.38,.1,.25,1), transform .25s var(--ease), opacity .25s ease, border-color .22s ease;
+    animation: none;
+  }
+  .orbit-chat {
+    position: absolute; bottom: calc(100% + 7px); left: 50%; transform: translateX(-50%);
+    padding: 3px 9px; border-radius: 99px;
+    background: rgba(255,255,255,0.95); color: #0e1022;
+    font-size: 9.5px; font-weight: 800; white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+    pointer-events: none;
+  }
+  .orbit-chat::after {
+    content: ""; position: absolute; left: 50%; top: 100%; transform: translateX(-50%);
+    border: 4px solid transparent; border-top-color: rgba(255,255,255,0.95);
+  }
+
+  /* ══════════════════════════════════════════════════
+     TOP-10 WINNERS PFP TRANSITION (Slide 7)
+     ══════════════════════════════════════════════════ */
+  .top10-pfp-burst {
+    position: absolute; inset: 0; pointer-events: none; z-index: 56;
+  }
+  .t10-fly {
+    position: absolute; width: 62px; height: 62px; border-radius: 50%; overflow: hidden;
+    border: 3px solid #ffbe3b; box-shadow: 0 0 26px rgba(255,190,59,0.75);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; color: #fff; font-size: 20px; background: #26294a;
+    left: 50%; top: 50%; opacity: 0;
+    animation: t10FlyOut 1.15s cubic-bezier(.2,.88,.3,1) forwards;
+  }
+  .t10-fly img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @keyframes t10FlyOut {
+    0%   { opacity: 0; transform: translate(-50%,-50%) scale(0.2) rotate(-18deg); }
+    28%  { opacity: 1; transform: translate(calc(-50% + var(--fx)*0.55), calc(-50% + var(--fy)*0.55)) scale(1.18) rotate(6deg); }
+    72%  { opacity: 0.95; transform: translate(calc(-50% + var(--fx)), calc(-50% + var(--fy))) scale(1.0) rotate(0deg); }
+    100% { opacity: 0; transform: translate(calc(-50% + var(--fx)*1.3), calc(-50% + var(--fy)*1.3)) scale(0.45) rotate(12deg); }
+  }
+
+  /* ══════════════════════════════════════════════════
+     SEASONAL FESTIVE TRANSITIONS (INDIAN + HOLIDAYS!)
+     ══════════════════════════════════════════════════ */
+  .season-fx { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 54; }
+
+  /* Makar Sankranti — soaring paper kites! */
+  .kite {
+    position: absolute; width: 34px; height: 34px;
+    transform: rotate(45deg); border-radius: 3px;
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+    opacity: 0; animation: kiteSoar 1.55s ease-out forwards;
+  }
+  .kite::after {
+    content: ""; position: absolute; right: -22px; bottom: -22px;
+    width: 30px; height: 3px; background: rgba(255,255,255,0.75);
+    transform: rotate(45deg); transform-origin: left center;
+  }
+  @keyframes kiteSoar {
+    0%   { opacity: 0; transform: translate(0, 80px) rotate(32deg) scale(0.5); }
+    22%  { opacity: 1; }
+    100% { opacity: 0; transform: translate(var(--kx), -420px) rotate(58deg) scale(1.1); }
+  }
+
+  /* Holi — vibrant gulal powder splashes! */
+  .holi-splash {
+    position: absolute; border-radius: 50%; filter: blur(10px);
+    opacity: 0; transform: scale(0.15);
+    animation: holiBloom 1.25s cubic-bezier(.22,.8,.28,1) forwards;
+    mix-blend-mode: screen;
+  }
+  @keyframes holiBloom {
+    0%   { opacity: 0; transform: scale(0.12); }
+    35%  { opacity: 0.82; transform: scale(1.05); }
+    100% { opacity: 0; transform: scale(1.55); }
+  }
+
+  /* Dussehra — glowing golden arrow + embers! */
+  .dussehra-arrow {
+    position: absolute; left: -30%; top: 58%; width: 220px; height: 6px;
+    background: linear-gradient(90deg, transparent, #ff6b35, #ffbe3b, #fff);
+    border-radius: 99px; transform: rotate(-18deg);
+    box-shadow: 0 0 28px #ffbe3b, 0 0 56px #ff6b35;
+    animation: arrowShoot 0.9s cubic-bezier(.28,.65,.22,1) forwards;
+  }
+  .dussehra-arrow::after {
+    content: ""; position: absolute; right: -14px; top: -9px;
+    border: 12px solid transparent; border-left: 20px solid #fff;
+    filter: drop-shadow(0 0 12px #ffbe3b);
+  }
+  @keyframes arrowShoot {
+    0%   { transform: translate(-20vw, 18vh) rotate(-18deg); opacity: 0; }
+    20%  { opacity: 1; }
+    85%  { opacity: 1; }
+    100% { transform: translate(145vw, -38vh) rotate(-18deg); opacity: 0; }
+  }
+
+  /* Diwali — floating glowing diyas & warm spark glow! */
+  .diwali-glow {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 85%, rgba(255,190,59,0.5), rgba(255,107,53,0.18) 45%, transparent 72%);
+    animation: holiBloom 1.3s ease forwards;
+  }
+  .season-item {
+    position: absolute; font-size: 28px; opacity: 0;
+    filter: drop-shadow(0 0 12px rgba(255,190,59,0.75));
+  }
+  .season-item.rise { animation: itemRise 1.6s ease-out forwards; }
+  .season-item.fall { animation: itemFall 1.65s linear forwards; }
+  @keyframes itemRise {
+    0%   { opacity: 0; transform: translateY(40px) scale(0.5); }
+    22%  { opacity: 1; transform: translateY(-40px) scale(1.1); }
+    100% { opacity: 0; transform: translateY(-340px) scale(0.85) rotate(12deg); }
+  }
+  @keyframes itemFall {
+    0%   { opacity: 0; transform: translateY(-40px) rotate(0deg) scale(0.6); }
+    18%  { opacity: 1; }
+    100% { opacity: 0; transform: translate(var(--sw, 30px), 108vh) rotate(220deg) scale(1); }
+  }
+
+  /* Chhath Puja — serene saffron sunset rise + glowing river lamps */
+  .chhath-sun {
+    position: absolute; left: 50%; bottom: -110px; width: 280px; height: 280px;
+    transform: translateX(-50%); border-radius: 50%;
+    background: radial-gradient(circle, #fff3b0 0%, #ffb703 38%, #fb8500 68%, transparent 74%);
+    filter: blur(6px); opacity: 0;
+    animation: chhathRise 1.5s var(--ease) forwards;
+  }
+  @keyframes chhathRise {
+    0%   { opacity: 0; bottom: -180px; transform: translateX(-50%) scale(0.7); }
+    42%  { opacity: 0.85; bottom: 26%; transform: translateX(-50%) scale(1.05); }
+    100% { opacity: 0; bottom: 48%; transform: translateX(-50%) scale(1.25); }
+  }
+
+  /* Funny speech fallback marker */
   .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px); background: #14f1d9; color: #061316; font-weight: 800; font-size: 12px; padding: 8px 16px; border-radius: 99px; opacity: 0; pointer-events: none; transition: all 0.28s var(--ease); z-index: 99; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 </style>
@@ -1277,64 +1557,188 @@
     renderPresenterCard(slot, slideIdx, pick, hop);
   }
 
+  function runTop10PfpTransition() {
+    const wrap = document.createElement('div');
+    wrap.className = 'top10-pfp-burst';
+    D.top10.forEach((m, i) => {
+      const ang = (Math.PI * 2 * i) / D.top10.length - Math.PI / 2;
+      const dist = Math.min(deckEl.clientWidth || 460, deckEl.clientHeight || 680) * 0.42;
+      const tile = document.createElement('div');
+      tile.className = 't10-fly';
+      tile.style.setProperty('--fx', `${Math.round(Math.cos(ang) * dist)}px`);
+      tile.style.setProperty('--fy', `${Math.round(Math.sin(ang) * dist)}px`);
+      tile.style.animationDelay = `${i * 0.04}s`;
+      tile.style.background = m.col || '#5865f2';
+      if (m.av) {
+        const img = document.createElement('img'); img.src = m.av; img.alt = '';
+        img.addEventListener('error', () => { img.remove(); tile.textContent = (m.name||'?')[0].toUpperCase(); }, { once: true });
+        tile.appendChild(img);
+      } else { tile.textContent = (m.name||'?')[0].toUpperCase(); }
+      wrap.appendChild(tile);
+    });
+    fxLayer.appendChild(wrap);
+  }
+
+  function runSeasonalFX(kind) {
+    const box = document.createElement('div');
+    box.className = 'season-fx';
+    if (kind === 'sankranti') {
+      const cols = ['#ff4d8d','#ffbe3b','#18f2d8','#a855f7','#34f59a','#fb8500'];
+      for (let i = 0; i < 8; i++) {
+        const k = document.createElement('div'); k.className = 'kite';
+        k.style.left = `${8 + Math.random() * 82}%`;
+        k.style.bottom = `${-10 + Math.random() * 20}%`;
+        k.style.background = cols[i % cols.length];
+        k.style.setProperty('--kx', `${Math.round((Math.random() - 0.5) * 180)}px`);
+        k.style.animationDelay = `${i * 0.07}s`;
+        box.appendChild(k);
+      }
+    } else if (kind === 'holi') {
+      const cols = ['#ff2a85','#ffbe0b','#00f5d4','#8338ec','#3a86ff','#70e000'];
+      for (let i = 0; i < 10; i++) {
+        const sp = document.createElement('div'); sp.className = 'holi-splash';
+        const sz = 110 + Math.random() * 140;
+        sp.style.width = `${sz}px`; sp.style.height = `${sz}px`;
+        sp.style.left = `${Math.random() * 86}%`; sp.style.top = `${Math.random() * 82}%`;
+        sp.style.background = cols[i % cols.length];
+        sp.style.animationDelay = `${i * 0.055}s`;
+        box.appendChild(sp);
+      }
+    } else if (kind === 'dussehra') {
+      const ar = document.createElement('div'); ar.className = 'dussehra-arrow';
+      box.appendChild(ar);
+      for (let i = 0; i < 10; i++) {
+        const sp = document.createElement('div'); sp.className = 'season-item rise';
+        sp.textContent = i % 2 === 0 ? '🔥' : '✨';
+        sp.style.left = `${10 + Math.random() * 80}%`;
+        sp.style.bottom = `${5 + Math.random() * 35}%`;
+        sp.style.animationDelay = `${0.12 + i * 0.05}s`;
+        box.appendChild(sp);
+      }
+    } else if (kind === 'diwali') {
+      const g = document.createElement('div'); g.className = 'diwali-glow'; box.appendChild(g);
+      for (let i = 0; i < 12; i++) {
+        const d = document.createElement('div'); d.className = 'season-item rise';
+        d.textContent = i % 3 === 0 ? '✨' : '🪔';
+        d.style.left = `${6 + Math.random() * 88}%`;
+        d.style.bottom = `${-4 + Math.random() * 18}%`;
+        d.style.animationDelay = `${i * 0.06}s`;
+        box.appendChild(d);
+      }
+    } else if (kind === 'chhath') {
+      const sun = document.createElement('div'); sun.className = 'chhath-sun'; box.appendChild(sun);
+      for (let i = 0; i < 9; i++) {
+        const d = document.createElement('div'); d.className = 'season-item rise';
+        d.textContent = i % 2 === 0 ? '🪔' : '🌅';
+        d.style.left = `${8 + Math.random() * 84}%`;
+        d.style.bottom = `${2 + Math.random() * 14}%`;
+        d.style.animationDelay = `${i * 0.08}s`;
+        box.appendChild(d);
+      }
+    } else if (kind === 'christmas') {
+      for (let i = 0; i < 16; i++) {
+        const f = document.createElement('div'); f.className = 'season-item fall';
+        f.textContent = i % 5 === 0 ? '🎄' : (i % 4 === 0 ? '⭐' : '❄️');
+        f.style.fontSize = `${18 + Math.random() * 16}px`;
+        f.style.left = `${Math.random() * 96}%`; f.style.top = '-24px';
+        f.style.setProperty('--sw', `${Math.round((Math.random() - 0.5) * 90)}px`);
+        f.style.animationDelay = `${i * 0.05}s`;
+        box.appendChild(f);
+      }
+    } else if (kind === 'newyear') {
+      const em = ['🎉','🎊','✨','🎆','🥂'];
+      for (let i = 0; i < 14; i++) {
+        const f = document.createElement('div'); f.className = 'season-item fall';
+        f.textContent = em[i % em.length];
+        f.style.left = `${Math.random() * 96}%`; f.style.top = '-24px';
+        f.style.setProperty('--sw', `${Math.round((Math.random() - 0.5) * 110)}px`);
+        f.style.animationDelay = `${i * 0.05}s`;
+        box.appendChild(f);
+      }
+    }
+    fxLayer.appendChild(box);
+  }
+
   function runTransitionFX(toIdx) {
     fxLayer.innerHTML = '';
     const clr = (ms) => setTimeout(() => { fxLayer.innerHTML = ''; }, ms);
 
     if (toIdx === 2) {
-      // 1 -> 2: Server Logo Squircle Morph
+      // 1 -> 2: Server Logo Squircle Morph (unchanged)
       const wrap = document.createElement('div'); wrap.className = 'logo-morph go';
       wrap.innerHTML = `<div class="logo-morph-box">${D.serverIcon ? `<img src="${esc(D.serverIcon)}" alt="" onerror="this.remove()"/>` : ''}</div>`;
       fxLayer.appendChild(wrap); clr(980);
     } else if (toIdx === 3) {
-      // 2 -> 3: 12-Bar Equalizer Curtain Rise
+      // 2 -> 3: 12-Bar Equalizer Curtain Rise (unchanged)
       const c = document.createElement('div'); c.className = 'eq-curtain';
       for (let i = 0; i < 12; i++) {
         const b = document.createElement('div'); b.className = 'eq-col';
         b.style.animationDelay = `${i * 0.025}s`; c.appendChild(b);
       }
       fxLayer.appendChild(c); clr(1150);
+    } else if (toIdx === 4) {
+      // Seasonal: Makar Sankranti soaring kites!
+      runSeasonalFX('sankranti'); clr(1700);
     } else if (toIdx === 5) {
-      // 4 -> 5: CUTE CHARACTER COMES IN & RIPS THE PAGE!
+      // 4 -> 5: CUTE CHARACTER COMES IN & RIPS THE PAGE! (unchanged)
       AudioEngine.paperRip();
       const w = document.createElement('div'); w.className = 'tear-wrap';
       w.innerHTML = `<div class="tear-sheet"><div class="tear-edge-glow"></div></div>${wizardSvg}`;
       fxLayer.appendChild(w); clr(1150);
+    } else if (toIdx === 6) {
+      // Seasonal: Holi gulal powder splashes!
+      runSeasonalFX('holi'); clr(1450);
     } else if (toIdx === 7) {
-      // 6 -> 7: Golden Stage Spotlights + Firework!
+      // 6 -> 7: Golden Stage Spotlights + NEW Top-10 Winners PFP Burst + Firework!
       fxLayer.innerHTML = `<div class="spot-sweep"><div class="spot-cone spot-l"></div><div class="spot-cone spot-r"></div></div>`;
+      runTop10PfpTransition();
       setTimeout(() => { fxSalvo(2); AudioEngine.firework(); }, 220);
-      clr(950);
+      clr(1350);
+    } else if (toIdx === 8) {
+      // Seasonal: Dussehra glowing arrow!
+      runSeasonalFX('dussehra'); clr(1250);
     } else if (toIdx === 9) {
-      // 8 -> 9: Lunar Eclipse Arc
+      // 8 -> 9: Lunar Eclipse Arc (unchanged)
       fxLayer.innerHTML = `<div class="eclipse-disc"></div>`; clr(920);
     } else if (toIdx === 10) {
-      // 9 -> 10: Full-Screen PFP Mosaic Wave + 22-Person Peak Call Fireworks!
+      // 9 -> 10: Full-Screen PFP Mosaic Wave + 22-Person Peak Call Fireworks! (unchanged)
       runPfpWallTransition();
       setTimeout(() => { fxSalvo(3); AudioEngine.firework(); }, 220);
+    } else if (toIdx === 11) {
+      // Seasonal: Diwali glowing diyas!
+      runSeasonalFX('diwali'); clr(1750);
     } else if (toIdx === 12) {
-      // 11 -> 12: Quick PFP Cascade Wave into Speedrun Awards
+      // 11 -> 12: Quick PFP Cascade Wave into Speedrun Awards (unchanged)
       runPfpWallTransition();
+    } else if (toIdx === 13) {
+      // Seasonal: Chhath Puja sunset & glowing lamps!
+      runSeasonalFX('chhath'); clr(1750);
     } else if (toIdx === 14) {
-      // 13 -> 14: 3-Slice Triangle Prism
+      // 13 -> 14: 3-Slice Triangle Prism (unchanged)
       fxLayer.innerHTML = `<div class="prism-slice ps-1"></div><div class="prism-slice ps-2"></div><div class="prism-slice ps-3"></div>`;
       clr(880);
     } else if (toIdx === 15) {
-      // 14 -> 15: Beat-Synced SVG Waveform Wipe
+      // 14 -> 15: Beat-Synced SVG Waveform Wipe (unchanged)
       fxLayer.innerHTML = `<svg class="wave-wipe" viewBox="0 0 400 700" preserveAspectRatio="none"><path d="M0,120 Q50,60 100,120 T200,120 T300,120 T400,120 L400,700 L0,700 Z" fill="url(#wg)"/><defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#34f59a"/><stop offset="55%" stop-color="#5865f2"/><stop offset="100%" stop-color="#18f2d8"/></linearGradient></defs></svg>`;
       clr(920);
+    } else if (toIdx === 16) {
+      // Seasonal: Christmas snowflakes & holiday sparkles!
+      runSeasonalFX('christmas'); clr(1850);
     } else if (toIdx === 17) {
-      // 16 -> 17: VS Face-Off Spotlights
+      // 16 -> 17: VS Face-Off Spotlights (unchanged)
       fxLayer.innerHTML = `<div class="spot-sweep"><div class="spot-cone spot-l"></div><div class="spot-cone spot-r"></div></div>`;
       clr(860);
     } else if (toIdx === 18) {
-      // 17 -> 18: Slanted Cinema Blinds
+      // 17 -> 18: Slanted Cinema Blinds (unchanged)
       const b = document.createElement('div'); b.className = 'blinds-wrap';
       for (let i = 0; i < 5; i++) {
         const s = document.createElement('div'); s.className = 'blind-slat';
         s.style.animationDelay = `${i * 0.04}s`; b.appendChild(s);
       }
       fxLayer.appendChild(b); clr(980);
+    } else if (toIdx === 19) {
+      // Seasonal: New Year 2027 confetti!
+      runSeasonalFX('newyear'); clr(1850);
     }
   }
 
@@ -1416,10 +1820,9 @@
           <p class="anim d3" style="font-size:16px;font-weight:700;margin-top:5px;">${esc(D.server)}</p>
           <div class="anim d4" style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
             <button class="cta" id="startBtn">▶ Start The Show</button>
-            <button class="cta ghost" id="jumpRank">My Rank</button>
           </div>
         </div>
-        <div class="hint-foot">Tap logo or Start · Tap anywhere for fireworks</div>
+        <div class="hint-foot">Tap logo or Start · Winners roam &amp; explode randomly!</div>
       `
     },
 
@@ -1851,36 +2254,98 @@
     }, 520);
   });
 
-  // Frame 1: Orbiting Interactive Award Winners -> Pop Like Fireworks!
+  // Frame 1: Roaming Award Winners with Funny Chat Bubbles + Random Auto-Explode (every 2–4s!)
+  let orbitRoamTimer = null;
+  let orbitPopTimer = null;
+  let orbitChips = [];
+
+  function stopIntroLoops() {
+    if (orbitRoamTimer) { clearInterval(orbitRoamTimer); orbitRoamTimer = null; }
+    if (orbitPopTimer) { clearTimeout(orbitPopTimer); orbitPopTimer = null; }
+  }
+
+  function randomSafeSpot(idx) {
+    // Keep away from center logo/title zone so nothing covers Start!
+    const bands = [
+      [14 + Math.random() * 22, 16 + Math.random() * 14], // top-left
+      [64 + Math.random() * 22, 16 + Math.random() * 14], // top-right
+      [12 + Math.random() * 20, 42 + Math.random() * 20], // mid-left
+      [68 + Math.random() * 20, 42 + Math.random() * 20], // mid-right
+      [16 + Math.random() * 24, 72 + Math.random() * 14], // bot-left
+      [60 + Math.random() * 24, 72 + Math.random() * 14], // bot-right
+    ];
+    return bands[idx % bands.length];
+  }
+
+  function popWinnerChip(entry) {
+    const { chip, w } = entry;
+    if (chip.classList.contains('popped')) return;
+    AudioEngine.firework();
+    const r = deckEl.getBoundingClientRect(), cr = chip.getBoundingClientRect();
+    const cx = (cr.left + cr.width / 2) - r.left;
+    const cy = (cr.top + cr.height / 2) - r.top;
+    launchFirework(cx, cy, w.col, 46);
+    setTimeout(() => launchFirework(cx + (Math.random() - 0.5) * 44, cy - 22, '#ffbe3b', 22), 130);
+    showPopCallout(cx, cy, `${w.label} · ${w.stat}`);
+    chip.classList.add('popped');
+    setTimeout(() => {
+      const [nx, ny] = randomSafeSpot(Math.floor(Math.random() * 6));
+      chip.style.left = `${nx}%`;
+      chip.style.top = `${ny}%`;
+      chip.classList.remove('popped');
+    }, 1500);
+  }
+
+  function scheduleAutoExplode() {
+    if (orbitPopTimer) clearTimeout(orbitPopTimer);
+    if (cur !== 1 || !orbitChips.length) return;
+    const delay = 2000 + Math.random() * 2000; // random 2–4 seconds!
+    orbitPopTimer = setTimeout(() => {
+      if (cur === 1 && orbitChips.length) {
+        const alive = orbitChips.filter(e => !e.chip.classList.contains('popped'));
+        if (alive.length) popWinnerChip(alive[Math.floor(Math.random() * alive.length)]);
+      }
+      scheduleAutoExplode();
+    }, delay);
+  }
+
   function populateIntroOrbit() {
+    stopIntroLoops();
     const orbit = document.getElementById('introOrbit'); if (!orbit) return;
     orbit.innerHTML = '';
+    orbitChips = [];
     const duoPartner = D.topDuosAll[0].b.name === D.top10[0].name ? D.topDuosAll[0].a : D.topDuosAll[0].b;
     const winners = [
-      { u: D.top10[0], label: '👑 #1 VC', stat: `${fmt(D.top10[0].hours)}h in VC!`, col: '#ffbe3b', pos: [21, 15, 8, -6] },
-      { u: duoPartner, label: '🤝 Top Duo', stat: `${fmt(D.topDuosAll[0].h)}h Duo!`, col: '#ff4d8d', pos: [77, 15, -8, 6] },
-      { u: D.topTriosAll[0].a, label: '🔱 Top Trio', stat: `${fmt(D.topTriosAll[0].h)}h Trio!`, col: '#38bdf8', pos: [79, 28, -8, -5] },
-      { u: D.topPfp[0], label: '👾 77× PFP', stat: `${D.topPfp[0].c} PFP swaps!`, col: '#e879f9', pos: [21, 74, 8, -6] },
-      { u: { name: 'Jockie Music', av: D.music.av, col: '#34f59a' }, label: '🎵 Aux King', stat: `${D.music.sessions} DJ sets!`, col: '#34f59a', pos: [77, 74, -8, -6] },
-      { u: D.topMutes[0].u, label: '🔇 Most Muted', stat: `${D.topMutes[0].c}× muted!`, col: '#fb7185', pos: [50, 84, 0, -6] },
+      { u: D.top10[0], label: '👑 #1 VC', stat: `${fmt(D.top10[0].hours)}h in VC!`, col: '#ffbe3b', chat: 'I pay rent in VC 😎' },
+      { u: duoPartner, label: '🤝 Top Duo', stat: `${fmt(D.topDuosAll[0].h)}h Duo!`, col: '#ff4d8d', chat: 'Always in #1’s call' },
+      { u: D.topTriosAll[0].a, label: '🔱 Top Trio', stat: `${fmt(D.topTriosAll[0].h)}h Trio!`, col: '#38bdf8', chat: '3-stack undefeated' },
+      { u: D.topPfp[0], label: '👾 77× PFP', stat: `${D.topPfp[0].c} PFP swaps!`, col: '#e879f9', chat: 'New face who dis?' },
+      { u: { name: 'Jockie Music', av: D.music.av, col: '#34f59a' }, label: '🎵 Aux King', stat: `${D.music.sessions} DJ sets!`, col: '#34f59a', chat: 'Stop skipping songs!' },
+      { u: D.topMutes[0].u, label: '🔇 Most Muted', stat: `${D.topMutes[0].c}× muted!`, col: '#fb7185', chat: '1.6s world record 💀' },
     ];
     winners.forEach((w, i) => {
-      const [lx, ly, ox, oy] = w.pos;
+      const [lx, ly] = randomSafeSpot(i);
       const chip = document.createElement('button'); chip.type = 'button'; chip.className = 'orbit-ava';
-      chip.style.cssText = `left:${lx}%;top:${ly}%;--ox:${ox}px;--oy:${oy}px;animation-delay:${i*0.35}s;`;
-      chip.innerHTML = `${avaImg(w.u,'sm')}<span class="orbit-meta"><b>${esc(w.u.name)}</b><span>${w.label}</span></span>`;
+      chip.style.cssText = `left:${lx}%;top:${ly}%;transform:translate(-50%,-50%);`;
+      chip.innerHTML = `<span class="orbit-chat">${esc(w.chat)}</span>${avaImg(w.u,'sm')}<span class="orbit-meta"><b>${esc(w.u.name)}</b><span>${w.label}</span></span>`;
+      const entry = { chip, w };
       chip.addEventListener('click', (e) => {
-        e.stopPropagation(); AudioEngine.enable(); AudioEngine.firework();
-        const r = deckEl.getBoundingClientRect(), cr = chip.getBoundingClientRect();
-        const cx = (cr.left + cr.width/2) - r.left, cy = (cr.top + cr.height/2) - r.top;
-        launchFirework(cx, cy, w.col, 48);
-        setTimeout(() => launchFirework(cx + (Math.random()-0.5)*50, cy - 26, '#ffbe3b', 24), 130);
-        showPopCallout(cx, cy, `${w.label} · ${w.stat}`);
-        chip.classList.add('popped');
-        setTimeout(() => chip.classList.remove('popped'), 2100);
+        e.stopPropagation(); AudioEngine.enable(); popWinnerChip(entry);
       });
       orbit.appendChild(chip);
+      orbitChips.push(entry);
     });
+    // Continuously move all winners smoothly across the screen
+    orbitRoamTimer = setInterval(() => {
+      if (cur !== 1) return;
+      orbitChips.forEach((entry, i) => {
+        if (entry.chip.classList.contains('popped')) return;
+        const [nx, ny] = randomSafeSpot((i + Math.floor(Math.random() * 6)) % 6);
+        entry.chip.style.left = `${nx}%`;
+        entry.chip.style.top = `${ny}%`;
+      });
+    }, 2800);
+    if (cur === 1) scheduleAutoExplode();
   }
   populateIntroOrbit();
 
@@ -1898,7 +2363,6 @@
   }
   document.getElementById('logoHero').addEventListener('click', (e) => { e.stopPropagation(); launchFromLogo(); });
   document.getElementById('startBtn').addEventListener('click', (e) => { e.stopPropagation(); launchFromLogo(); });
-  document.getElementById('jumpRank').addEventListener('click', (e) => { e.stopPropagation(); AudioEngine.enable(); go(RANK_IDX); });
   document.getElementById('replayBtn').addEventListener('click', () => go(0));
 
   function animateSlideWidgets(node) {
@@ -2056,6 +2520,7 @@
     animateSlideWidgets(slideNodes[cur]);
 
     if (cur === 1) populateIntroOrbit();
+    else stopIntroLoops();
     updateHost(cur, false);
     if (cur !== 0 && cur !== 4) AudioEngine.whoosh();
     if (shiftTimer) { clearInterval(shiftTimer); shiftTimer = null; }
